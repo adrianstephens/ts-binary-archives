@@ -1,0 +1,38 @@
+{
+	"name": "@isopodlabs/binary_archives",
+	"description": "A package for reading various archive file formats with TypeScript.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/adrianstephens/ts-binary-archives.git"
+	},
+	"exports": {
+		".": "./dist/index.js",
+		"./CompoundDocument": "./dist/CompoundDocument.js",
+		"./tar": "./dist/tar.js",
+		"./zip": "./dist/zip.js"
+	},
+	"files": [
+		"dist/**/*.{js,d.ts}",
+		"README.md"
+	],
+	"scripts": {
+		"build": "../node_modules/.bin/tsc",
+		"watch": "tsc --watch -p ./",
+		"lint": "eslint \"src/**/*.ts\"",
+		"link": "npm link @isopodlabs/binary",
+		"update": "npm install @isopodlabs/binary@latest"
+	},
+	"keywords": [
+		"binary",
+		"typescript",
+		"data",
+		"read",
+		"write"
+	],
+	"author": "Adrian Stephens",
+	"license": "MIT",
+	"version": "0.0.0",
+	"dependencies": {
+		"@isopodlabs/binary": "^2.0.1"
+	}
+}
